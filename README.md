@@ -117,7 +117,7 @@ Para empezar de cero sin la demo, crea `datos/actividades.json` con `{"actividad
 
 ```bash
 # Dar de alta y mover actividades
-python3 gestor.py nueva "MP3 · Programación de IA" "RA4 · Detector de spam" Pendiente 20/01
+python3 gestor.py nueva "MP3 · Programación de inteligencia artificial" "RA4 · Detector de spam" Pendiente 20/01
 python3 gestor.py marcar "Detector de spam" "Hecha, sin entregar"
 python3 gestor.py fecha "Detector de spam" 27/01        # sin año: la próxima vez que toque
 python3 gestor.py hecha "Detector de spam" 2027-01-18
