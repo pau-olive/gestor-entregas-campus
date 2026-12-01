@@ -1,0 +1,9 @@
+# Datos locales (actividades reales, buzón, campus, árbol generado)
+datos/
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*.bak*

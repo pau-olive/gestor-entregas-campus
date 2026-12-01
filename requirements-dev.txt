@@ -1,0 +1,2 @@
+# Solo para regenerar las capturas y la portada (el gestor no tiene dependencias)
+playwright>=1.40

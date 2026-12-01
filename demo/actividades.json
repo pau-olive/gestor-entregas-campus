@@ -1,0 +1,128 @@
+{
+  "actividades": [
+    {
+      "modulo": "MP1 · Modelos de inteligencia artificial",
+      "actividad": "RA1 · Casos de uso de IA en un sector",
+      "estado": "Entregada",
+      "fecha": "2026-10-14",
+      "hecha": "2026-10-12",
+      "campus_id": "1101",
+      "enunciado": ["MP1_RA1_Casos_de_uso*.pdf"],
+      "entrega": ["Casos de uso IA - Pau Olive*.pdf"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP1 · Modelos de inteligencia artificial",
+      "actividad": "RA2 · Ética y sesgos: análisis de un caso",
+      "estado": "Hecha, sin entregar",
+      "fecha": "2026-12-04",
+      "campus_id": "1102",
+      "nota": "Repasar la conclusión antes de subirla.",
+      "enunciado": ["MP1_RA2_Etica*.pdf"],
+      "entrega": ["Analisis etico*.pdf"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP2 · Sistemas de aprendizaje automático",
+      "actividad": "Apuntes de clase",
+      "estado": "Apuntes",
+      "fecha": null,
+      "enunciado": [],
+      "entrega": [],
+      "apoyo": ["MP2 - Sesion 1*.pptx", "MP2 - Sesion 2*.pptx", "MP2 - Sesion 3*.pptx"]
+    },
+    {
+      "modulo": "MP2 · Sistemas de aprendizaje automático",
+      "actividad": "RA1 · Regresión lineal desde cero",
+      "estado": "Entregada",
+      "fecha": "2026-10-30",
+      "campus_id": "1103",
+      "enunciado": ["MP2_RA1_Regresion*.pdf"],
+      "entrega": ["regresion_lineal*.ipynb"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP2 · Sistemas de aprendizaje automático",
+      "actividad": "RA2 · Evaluación de modelos con validación cruzada",
+      "estado": "Pendiente",
+      "fecha": "2026-12-10",
+      "campus_id": "1104",
+      "enunciado": ["MP2_RA2_Evaluacion*.pdf"],
+      "entrega": [],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP3 · Programación de inteligencia artificial",
+      "actividad": "RA1 · Clasificador KNN desde cero",
+      "estado": "Entregada",
+      "fecha": "2026-11-06",
+      "hecha": "2026-11-05",
+      "campus_id": "1105",
+      "nota": "Hay tres versiones del informe en las descargas: se coge la más nueva.",
+      "enunciado": ["MP3_RA1_KNN*.pdf"],
+      "entrega": ["Informe KNN - Pau Olive*.pdf", "knn*.py"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP3 · Programación de inteligencia artificial",
+      "actividad": "RA2 · Árboles de decisión y Random Forest",
+      "estado": "Pendiente",
+      "fecha": "2026-11-28",
+      "campus_id": "1106",
+      "nota": "Vencida: preguntar si se acepta fuera de plazo.",
+      "enunciado": ["MP3_RA2_Arboles*.pdf"],
+      "entrega": ["Informe arboles*.pdf"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP3 · Programación de inteligencia artificial",
+      "actividad": "RA3 · Red neuronal para dígitos manuscritos",
+      "estado": "Pendiente",
+      "fecha": "2026-12-18",
+      "campus_id": "1107",
+      "enunciado": [],
+      "entrega": [],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP4 · Sistemas de Big Data",
+      "actividad": "P1 · Limpieza de un dataset con pandas",
+      "estado": "Entregada",
+      "fecha": "2026-10-20",
+      "campus_id": "1108",
+      "enunciado": ["MP4_P1_Limpieza*.pdf"],
+      "entrega": ["limpieza_dataset*.zip"],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP4 · Sistemas de Big Data",
+      "actividad": "P2 · Pipeline ETL con Spark",
+      "estado": "Hecha, sin entregar",
+      "fecha": "2026-12-07",
+      "campus_id": "1109",
+      "enunciado": ["MP4_P2_ETL*.pdf"],
+      "entrega": ["etl_spark*.ipynb"],
+      "apoyo": ["Guion defensa ETL*.md"]
+    },
+    {
+      "modulo": "MP5 · Big Data aplicado",
+      "actividad": "RA1 · Cuadro de mando de ventas",
+      "estado": "Pendiente",
+      "fecha": "2027-01-15",
+      "campus_id": "1110",
+      "enunciado": [],
+      "entrega": [],
+      "apoyo": []
+    },
+    {
+      "modulo": "MP5 · Big Data aplicado",
+      "actividad": "Charla: arquitectura de datos en la nube",
+      "estado": "No evaluable",
+      "fecha": null,
+      "enunciado": [],
+      "entrega": [],
+      "apoyo": []
+    }
+  ],
+  "campus_vistos": ["1101", "1102", "1103", "1104", "1105", "1106", "1107", "1108", "1109", "1110"]
+}

@@ -1,0 +1,21 @@
+{
+  "nota": "Campus virtual de mentira para el modo demo. Todo es inventado.",
+  "tareas": [
+    {"id": "1101", "curso": "MP1 Modelos de inteligencia artificial", "nombre": "RA1 - Casos de uso de IA", "vence": "2026-10-14", "entregada": true},
+    {"id": "1102", "curso": "MP1 Modelos de inteligencia artificial", "nombre": "RA2 - Ética y sesgos", "vence": "2026-12-04", "entregada": false},
+    {"id": "1103", "curso": "MP2 Sistemas de aprendizaje automático", "nombre": "RA1 - Regresión lineal", "vence": "2026-10-30", "entregada": true},
+    {"id": "1104", "curso": "MP2 Sistemas de aprendizaje automático", "nombre": "RA2 - Evaluación de modelos", "vence": "2026-12-10", "entregada": false},
+    {"id": "1105", "curso": "MP3 Programación de inteligencia artificial", "nombre": "RA1 - KNN", "vence": "2026-11-06", "entregada": true},
+    {"id": "1106", "curso": "MP3 Programación de inteligencia artificial", "nombre": "RA2 - Árboles de decisión", "vence": "2026-11-28", "entregada": false},
+    {"id": "1107", "curso": "MP3 Programación de inteligencia artificial", "nombre": "RA3 - Red neuronal", "vence": "2026-12-18", "entregada": false},
+    {"id": "1108", "curso": "MP4 Sistemas de Big Data", "nombre": "P1 - Limpieza de datos", "vence": "2026-10-20", "entregada": true},
+    {"id": "1109", "curso": "MP4 Sistemas de Big Data", "nombre": "P2 - Pipeline ETL", "vence": "2026-12-07", "entregada": true},
+    {"id": "1110", "curso": "MP5 Big Data aplicado", "nombre": "RA1 - Cuadro de mando", "vence": "2027-01-15", "entregada": false},
+    {"id": "1111", "curso": "MP4 Sistemas de Big Data", "nombre": "P3 · Consultas sobre un data lake", "vence": "2026-12-14", "entregada": false,
+     "enunciado": "Carga los ficheros Parquet del data lake de ejemplo y responde a las cinco preguntas de negocio con Spark SQL. Entrega un notebook y un informe breve.",
+     "adjuntos": [{"nombre": "P3_DataLake_preguntas.md", "contenido": "# P3 · Preguntas de negocio\n\n1. Ventas por mes\n2. Top 10 productos\n3. Clientes recurrentes\n4. Ticket medio por canal\n5. Estacionalidad\n"}]},
+    {"id": "1112", "curso": "MP2 Sistemas de aprendizaje automático", "nombre": "RA3 · Clustering de clientes", "vence": "2026-12-21", "entregada": false,
+     "enunciado": "Segmenta los clientes del dataset de ejemplo con dos algoritmos de clustering y justifica el número de grupos.",
+     "adjuntos": [{"nombre": "clientes_ejemplo.csv", "contenido": "id,edad,gasto_anual,visitas\n1,34,1200,14\n2,51,430,3\n3,27,2210,25\n4,45,880,9\n"}]}
+  ]
+}
